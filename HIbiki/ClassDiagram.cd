@@ -1,0 +1,211 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1" MembersFormat="NameAndType">
+  <Class Name="HibikiDomain.BaseEntity">
+    <Position X="10.75" Y="2.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgA=</HashCode>
+      <FileName>BaseEntity.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="HibikiDomain.Genero">
+    <Position X="5.25" Y="8" Width="1.5" />
+    <InheritanceLine Type="HibikiDomain.BaseEntity" ManuallyRouted="true" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="12.25" Y="2.886" />
+        <Point X="12.625" Y="2.886" />
+        <Point X="12.625" Y="9.608" />
+        <Point X="11.521" Y="9.608" Type="JumpStart" />
+        <Point X="11.354" Y="9.608" Type="JumpEnd" />
+        <Point X="5.938" Y="9.608" />
+        <Point X="5.938" Y="9.233" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier>
+      <HashCode>AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Genero.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="HibikiDomain.Artista">
+    <Position X="10.25" Y="4" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Artista.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="HibikiDomain.Users">
+    <Position X="4.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AQAAAAAAAAAAAAAgAAAAIAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Users.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="HibikiDomain.Reproducao">
+    <Position X="6.5" Y="1.75" Width="1.5" />
+    <AssociationLine Name="Users" Type="HibikiDomain.Users" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="7.25" Y="1.75" />
+        <Point X="7.25" Y="1.108" />
+        <Point X="6" Y="1.108" />
+      </Path>
+    </AssociationLine>
+    <AssociationLine Name="Musica" Type="HibikiDomain.Musica">
+      <MemberNameLabel ManuallyPlaced="true">
+        <Position X="-0.648" Y="0.093" />
+      </MemberNameLabel>
+    </AssociationLine>
+    <TypeIdentifier>
+      <HashCode>AAAAACEAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Reproducao.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="Users" />
+      <Property Name="Musica" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="HibikiDomain.Musica">
+    <Position X="5.25" Y="4" Width="1.75" />
+    <InheritanceLine Type="HibikiDomain.BaseEntity" FixedFromPoint="true">
+      <Path>
+        <Point X="12.062" Y="3.353" />
+        <Point X="12.062" Y="3.625" />
+        <Point X="6.833" Y="3.625" Type="JumpStart" />
+        <Point X="6.667" Y="3.625" Type="JumpEnd" />
+        <Point X="6.125" Y="3.625" />
+        <Point X="6.125" Y="4" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier>
+      <HashCode>AQAAAAIAAAAAAAAAAAABAAAAAAAAAAAAIAAQAAEAAAA=</HashCode>
+      <FileName>Musica.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="Artista" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="HibikiDomain.Album">
+    <Position X="0.5" Y="3.75" Width="1.5" />
+    <InheritanceLine Type="HibikiDomain.BaseEntity" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="12.062" Y="3.353" />
+        <Point X="12.062" Y="3.625" />
+        <Point X="6.833" Y="3.625" Type="JumpStart" />
+        <Point X="6.667" Y="3.625" Type="JumpEnd" />
+        <Point X="2.375" Y="3.625" />
+        <Point X="2.375" Y="4.375" />
+        <Point X="2" Y="4.375" />
+      </Path>
+    </InheritanceLine>
+    <AssociationLine Name="Artista" Type="HibikiDomain.Artista" ManuallyRouted="true" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="1.125" Y="5.175" />
+        <Point X="1.125" Y="9.791" />
+        <Point X="11.438" Y="9.791" />
+        <Point X="11.438" Y="5.233" />
+      </Path>
+    </AssociationLine>
+    <TypeIdentifier>
+      <HashCode>AQAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAEAAAA=</HashCode>
+      <FileName>Album.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="Musica" />
+      <Property Name="Artista" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="HibikiDomain.Playlist">
+    <Position X="1" Y="1.75" Width="1.5" />
+    <InheritanceLine Type="HibikiDomain.BaseEntity" ManuallyRouted="true" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="11.875" Y="2.25" />
+        <Point X="11.875" Y="0.339" />
+        <Point X="1.625" Y="0.339" />
+        <Point X="1.625" Y="1.75" />
+      </Path>
+    </InheritanceLine>
+    <AssociationLine Name="Users" Type="HibikiDomain.Users" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="2.5" Y="2.063" />
+        <Point X="2.875" Y="2.063" />
+        <Point X="2.875" Y="1.108" />
+        <Point X="4.5" Y="1.108" />
+      </Path>
+    </AssociationLine>
+    <TypeIdentifier>
+      <HashCode>AQAAACAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAA=</HashCode>
+      <FileName>Playlist.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="Users" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="HibikiDomain.Musica_Featured">
+    <Position X="8" Y="4.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAA=</HashCode>
+      <FileName>Musica_Featured.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="Musica" />
+      <Property Name="Artista" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="HibikiDomain.Artista_Genero">
+    <Position X="8.5" Y="5.5" Width="1.5" />
+    <AssociationLine Name="Artista" Type="HibikiDomain.Artista" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="10" Y="5.938" />
+        <Point X="10.75" Y="5.938" />
+        <Point X="10.75" Y="5.233" />
+      </Path>
+    </AssociationLine>
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAEAAAA=</HashCode>
+      <FileName>Artista_Genero.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="Artista" />
+      <Property Name="Genero" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="HibikiDomain.Album_Genero">
+    <Position X="2.25" Y="5.5" Width="1.5" />
+    <AssociationLine Name="Album" Type="HibikiDomain.Album" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="2.25" Y="5.938" />
+        <Point X="1.438" Y="5.938" />
+        <Point X="1.438" Y="5.175" />
+      </Path>
+    </AssociationLine>
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAACAAAAAA=</HashCode>
+      <FileName>Album_Genero.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="Genero" />
+      <Property Name="Album" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="HibikiDomain.Musica_Genero">
+    <Position X="5.25" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAEAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Musica_Genero.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="Musica" />
+      <Property Name="Genero" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="HibikiDomain.Musica_Playlist">
+    <Position X="4" Y="2.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAQAAEAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAEAAA=</HashCode>
+      <FileName>Musica_Playlist.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="Playlist" />
+      <Property Name="Musica" />
+    </ShowAsAssociation>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
