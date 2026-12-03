@@ -39,6 +39,9 @@
             ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
             flowLayoutConsulta.SuspendLayout();
             SuspendLayout();
+            // 
+            // tabControlBase
+            // 
             tabControlBase.Controls.Add(tabPageCadastro);
             tabControlBase.Controls.Add(tabPageConsulta);
             tabControlBase.Depth = 0;
@@ -51,6 +54,9 @@
             tabControlBase.Size = new Size(894, 431);
             tabControlBase.TabIndex = 1;
             tabControlBase.SelectedIndexChanged += tabControlBase_SelectedIndexChanged;
+            // 
+            // tabPageCadastro
+            // 
             tabPageCadastro.Controls.Add(txtBoxId);
             tabPageCadastro.Controls.Add(flowLayoutCadastro);
             tabPageCadastro.Location = new Point(4, 29);
@@ -60,6 +66,9 @@
             tabPageCadastro.TabIndex = 0;
             tabPageCadastro.Text = "Cadastro";
             tabPageCadastro.UseVisualStyleBackColor = true;
+            // 
+            // txtBoxId
+            // 
             txtBoxId.AnimateReadOnly = false;
             txtBoxId.AutoCompleteMode = AutoCompleteMode.None;
             txtBoxId.AutoCompleteSource = AutoCompleteSource.None;
@@ -88,6 +97,9 @@
             txtBoxId.TextAlign = HorizontalAlignment.Left;
             txtBoxId.TrailingIcon = null;
             txtBoxId.UseSystemPasswordChar = false;
+            // 
+            // flowLayoutCadastro
+            // 
             flowLayoutCadastro.Controls.Add(materialBtnSalvar);
             flowLayoutCadastro.Controls.Add(materialBtnCancelar);
             flowLayoutCadastro.Dock = DockStyle.Bottom;
@@ -98,6 +110,9 @@
             flowLayoutCadastro.Size = new Size(862, 52);
             flowLayoutCadastro.TabIndex = 1;
             flowLayoutCadastro.WrapContents = false;
+            // 
+            // materialBtnSalvar
+            // 
             materialBtnSalvar.AutoSize = false;
             materialBtnSalvar.AutoSizeMode = AutoSizeMode.GrowAndShrink;
             materialBtnSalvar.Density = ReaLTaiizor.Controls.MaterialButton.MaterialButtonDensity.Default;
@@ -117,6 +132,9 @@
             materialBtnSalvar.UseAccentColor = false;
             materialBtnSalvar.UseVisualStyleBackColor = true;
             materialBtnSalvar.Click += materialBtnSalvar_Click;
+            // 
+            // materialBtnCancelar
+            // 
             materialBtnCancelar.AutoSize = false;
             materialBtnCancelar.AutoSizeMode = AutoSizeMode.GrowAndShrink;
             materialBtnCancelar.Density = ReaLTaiizor.Controls.MaterialButton.MaterialButtonDensity.Default;
@@ -136,6 +154,9 @@
             materialBtnCancelar.UseAccentColor = false;
             materialBtnCancelar.UseVisualStyleBackColor = true;
             materialBtnCancelar.Click += materialBtnCancelar_Click;
+            // 
+            // tabPageConsulta
+            // 
             tabPageConsulta.Controls.Add(dataGridView1);
             tabPageConsulta.Controls.Add(flowLayoutConsulta);
             tabPageConsulta.Location = new Point(4, 29);
@@ -145,6 +166,9 @@
             tabPageConsulta.TabIndex = 1;
             tabPageConsulta.Text = "Consulta";
             tabPageConsulta.UseVisualStyleBackColor = true;
+            // 
+            // dataGridView1
+            // 
             dataGridView1.AllowUserToAddRows = false;
             dataGridView1.AllowUserToDeleteRows = false;
             dataGridView1.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
@@ -184,6 +208,9 @@
             dataGridView1.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
             dataGridView1.Size = new Size(862, 322);
             dataGridView1.TabIndex = 0;
+            // 
+            // flowLayoutConsulta
+            // 
             flowLayoutConsulta.Controls.Add(materialBtnNovo);
             flowLayoutConsulta.Controls.Add(materialBtnEditar);
             flowLayoutConsulta.Controls.Add(materialBtnExcluir);
@@ -195,6 +222,9 @@
             flowLayoutConsulta.Size = new Size(862, 52);
             flowLayoutConsulta.TabIndex = 1;
             flowLayoutConsulta.WrapContents = false;
+            // 
+            // materialBtnNovo
+            // 
             materialBtnNovo.AutoSize = false;
             materialBtnNovo.AutoSizeMode = AutoSizeMode.GrowAndShrink;
             materialBtnNovo.Density = ReaLTaiizor.Controls.MaterialButton.MaterialButtonDensity.Default;
@@ -214,6 +244,9 @@
             materialBtnNovo.UseAccentColor = false;
             materialBtnNovo.UseVisualStyleBackColor = true;
             materialBtnNovo.Click += materialBtnNovo_Click;
+            // 
+            // materialBtnEditar
+            // 
             materialBtnEditar.AutoSize = false;
             materialBtnEditar.AutoSizeMode = AutoSizeMode.GrowAndShrink;
             materialBtnEditar.Density = ReaLTaiizor.Controls.MaterialButton.MaterialButtonDensity.Default;
@@ -233,6 +266,9 @@
             materialBtnEditar.UseAccentColor = false;
             materialBtnEditar.UseVisualStyleBackColor = true;
             materialBtnEditar.Click += materialBtnEditar_Click;
+            // 
+            // materialBtnExcluir
+            // 
             materialBtnExcluir.AutoSize = false;
             materialBtnExcluir.AutoSizeMode = AutoSizeMode.GrowAndShrink;
             materialBtnExcluir.Density = ReaLTaiizor.Controls.MaterialButton.MaterialButtonDensity.Default;
@@ -252,6 +288,9 @@
             materialBtnExcluir.UseAccentColor = false;
             materialBtnExcluir.UseVisualStyleBackColor = true;
             materialBtnExcluir.Click += materialBtnExcluir_Click;
+            // 
+            // tabSelector
+            // 
             tabSelector.BaseTabControl = tabControlBase;
             tabSelector.CharacterCasing = ReaLTaiizor.Controls.MaterialTabSelector.CustomCharacterCasing.Normal;
             tabSelector.Depth = 0;
@@ -264,12 +303,16 @@
             tabSelector.Size = new Size(894, 48);
             tabSelector.TabIndex = 2;
             tabSelector.Text = "materialTabSelector1";
+            // 
+            // CadastroBase
+            // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(900, 560);
             Controls.Add(tabControlBase);
             Controls.Add(tabSelector);
             Name = "CadastroBase";
+            StartPosition = FormStartPosition.CenterScreen;
             Text = "CadastroBase";
             tabControlBase.ResumeLayout(false);
             tabPageCadastro.ResumeLayout(false);
