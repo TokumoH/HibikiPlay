@@ -10,6 +10,7 @@ using System.Data;
 using System.Drawing;
 using System.Text;
 using System.Windows.Forms;
+using System.Windows.Media;
 
 namespace HibikiApp.Cadastros
 {
@@ -24,13 +25,14 @@ namespace HibikiApp.Cadastros
         private List<ArtistaViewModel> _featureds = new List<ArtistaViewModel>();
         private List<AlbumViewModel> _albuns = new List<AlbumViewModel>();
         private List<GeneroViewModel> _generos = new List<GeneroViewModel>();
-
+        private readonly MediaPlayer _leitorDuracao = new MediaPlayer();
         public CadastroMusica(IBaseService<Musica> musicaService, IBaseService<Artista> artistaService, IBaseService<Album> albumService, IBaseService<Genero> generoService)
         {
             _musicaService = musicaService;
             _artistaService = artistaService;
             _albumService = albumService;
             _generoService = generoService;
+            _leitorDuracao.MediaOpened += LeitorDuracao_MediaOpened;
             InitializeComponent();
             CarregaArtistas();
             CarregaAlbuns();
@@ -71,6 +73,14 @@ namespace HibikiApp.Cadastros
             clbFeatured.DisplayMember = nameof(ArtistaViewModel.Nome);
             clbFeatured.ValueMember = nameof(ArtistaViewModel.Id);
         }
+        private void LeitorDuracao_MediaOpened(object? sender, EventArgs e)
+        {
+            if (_leitorDuracao.NaturalDuration.HasTimeSpan)
+            {
+                txtBoxDuracao.Text = _leitorDuracao.NaturalDuration.TimeSpan.ToString(@"mm\:ss");
+            }
+            _leitorDuracao.Close();
+        }
 
         private List<int> GenerosMarcados()
         {
@@ -104,6 +114,7 @@ namespace HibikiApp.Cadastros
             if (caminho != string.Empty)
             {
                 txtBoxArquivo.Text = caminho;
+                _leitorDuracao.Open(new Uri(caminho));
             }
         }
 

@@ -74,7 +74,6 @@
             // 
             // tabSelector
             // 
-            tabSelector.Font = new Font("Roboto", 17.5F, FontStyle.Regular, GraphicsUnit.Pixel);
             tabSelector.Size = new Size(1174, 48);
             // 
             // txtBoxNome
@@ -172,7 +171,7 @@
             txtBoxDuracao.Name = "txtBoxDuracao";
             txtBoxDuracao.PasswordChar = '\0';
             txtBoxDuracao.PrefixSuffixText = null;
-            txtBoxDuracao.ReadOnly = false;
+            txtBoxDuracao.ReadOnly = true;
             txtBoxDuracao.RightToLeft = RightToLeft.No;
             txtBoxDuracao.SelectedText = "";
             txtBoxDuracao.SelectionLength = 0;

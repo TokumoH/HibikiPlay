@@ -121,6 +121,8 @@ namespace HibikiApp
             _player.Play();
             _musicaAtual = musica;
             _pausado = false;
+            pictureBoxMusica.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBoxMusica.ImageLocation = UriParaCaminho(_musicaAtual.cover);
             lblTocando.Text = $"Tocando: {musica.nome} - {musica.Artista?.nome}";
             RegistrarReproducao(usuarioId, musica);
         }
@@ -141,6 +143,14 @@ namespace HibikiApp
             {
                 MessageBox.Show(ex.InnerException?.Message ?? ex.Message, "Erro", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
+        }
+        protected string UriParaCaminho(Uri? uri)
+        {
+            if (uri == null)
+            {
+                return string.Empty;
+            }
+            return uri.IsFile ? uri.LocalPath : uri.ToString();
         }
     }
 }
