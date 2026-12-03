@@ -1,8 +1,8 @@
 ﻿# Estrutura
 Arquitetura DDD e Linguagem C#, feito no Visual Studio utilizando Windows Forms.
 
-# EbikiPlay: Sistema CRUD e Player
-O EbikiPlay é o um projeto final da matéria de Programação Orientada a Eventos (POE). Seu objetivo é realizar as atividades CRUD e funcionar como um player musical.
+# HibikiPlay: Sistema CRUD e Player
+O HibikiPlay é o um projeto final da matéria de Programação Orientada a Eventos (POE). Seu objetivo é realizar as atividades CRUD e funcionar como um player musical.
 
 ## Objetivos
 Ao final do projeto o EbikiPlay deve ser capaz de realizar cadastros de músicas, artistas, álbuns, usuários, gêneros e playlists conforme a especificação de cada classe. Também deve ser possível tocar as músicas cadastradas através da url local do arquivo adicionada no cadastro do sistema.
@@ -18,24 +18,24 @@ Conforme o projeto Cinema (<a href ="https://github.com/TokumoH/Cinema">Cinema</
 	• AutoMapper
 
 ## Estrutura de Diretórios Principais
-	/EbikiApp
+	/HibikiApp
 		/Base
 		/Cadastros
 		/Config
 		/Infra
 		/Models
-	/EbikiDomain
+	/HibikiDomain
 		/Base
 		/Diagrama
-	/EbikiRepository
+	/HibikiRepository
 		/Base
 		/Context
 		/Mapping
 		/Repository
-	/EbikiService
+	/HibikiService
 		/Base
 		/Validators
-	/EbikiTestes
+	/HibikiTestes
 
 
 
