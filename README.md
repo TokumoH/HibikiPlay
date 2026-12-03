@@ -18,22 +18,24 @@ Conforme o projeto Cinema (<a href ="https://github.com/TokumoH/Cinema">Cinema</
 	• AutoMapper
 
 ## Estrutura de Diretórios Principais
-	`/EbikiApp`
-		`/Base`
-		`/Cadastros`
-		`/Config`
-		`/Infra`
-		`/Models`
-	`/EbikiDomain`
-		`/Base`
-		`/Diagrama`
-	`/EbikiRepository`
-		`/Base`
-		`/Context`
-		`/Mapping`
-		`/Repository`
-	`/EbikiService`
-		`/Base`
-		`/Validators`
-	`/EbikiTestes`
+	/EbikiApp
+		/Base
+		/Cadastros
+		/Config
+		/Infra
+		/Models
+	/EbikiDomain
+		/Base
+		/Diagrama
+	/EbikiRepository
+		/Base
+		/Context
+		/Mapping
+		/Repository
+	/EbikiService
+		/Base
+		/Validators
+	/EbikiTestes
+
+
 

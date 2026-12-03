@@ -3,4 +3,8 @@
     <File Path="README.md" />
   </Folder>
   <Project Path="HIbiki/HibikiDomain.csproj" />
+  <Project Path="HibikiApp/HibikiApp.csproj" Id="d4b56d0c-385c-4c97-8999-6fabce398122" />
+  <Project Path="HibikiRepository/HibikiRepository.csproj" Id="7c301547-3fb6-4906-be75-bc5e050f8169" />
+  <Project Path="HibikiServices/HibikiServices.csproj" Id="9044f9ff-cd46-4ef5-be3a-fd598bf1200f" />
+  <Project Path="HibikiTeste/HibikiTeste.csproj" Id="94b00a87-d983-43f0-a4a8-e5353b1da556" />
 </Solution>
